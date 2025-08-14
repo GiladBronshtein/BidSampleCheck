@@ -1,0 +1,5 @@
+{
+  "name": "CSM BigQuery JSON Fetcher",
+  "description": "An application for Customer Success Managers to generate sample JSON data (requests, responses, etc.) based on specified filters, simulating a BigQuery database lookup. This empowers CSMs to self-serve data, reducing dependency on the Product Support team and improving response times.",
+  "requestFramePermissions": []
+}
